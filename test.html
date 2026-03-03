@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SkillMentor Test</title>
+</head>
+<body>
+    <h1>Test SkillMentor API</h1>
+    <input type="text" id="skills" placeholder="Enter skills (e.g., python machine learning)" style="width: 300px;">
+    <button onclick="getRecommendations()">Get Recommendations</button>
+    <div id="results"></div>
+
+    <script>
+        async function getRecommendations() {
+            const skills = document.getElementById('skills').value;
+            const response = await fetch('http://127.0.0.1:5000/recommend', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({skills: skills})
+            });
+            const data = await response.json();
+            document.getElementById('results').innerHTML = '<pre>' + JSON.stringify(data, null, 2) + '</pre>';
+        }
+    </script>
+</body>
+</html>

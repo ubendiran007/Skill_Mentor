@@ -1,0 +1,42 @@
+JOHN DOE
+Email: john.doe@example.com | Phone: +1-234-567-8900
+LinkedIn: linkedin.com/in/johndoe
+
+PROFESSIONAL SUMMARY
+Experienced software developer with 3 years of experience in full-stack web development and data science. 
+Passionate about machine learning and building scalable applications.
+
+SKILLS
+Programming Languages: Python, JavaScript, Java, C++
+Web Development: React, Node.js, Express, Django, Flask, HTML, CSS
+Data Science: Machine Learning, Deep Learning, TensorFlow, PyTorch, Pandas, NumPy
+Databases: SQL, MongoDB, PostgreSQL
+Cloud & DevOps: AWS, Docker, Git, CI/CD
+Tools: Figma, Jira, Agile, Scrum
+
+EXPERIENCE
+Software Developer | Tech Company Inc.
+June 2021 - Present
+- Developed web applications using React and Node.js
+- Implemented machine learning models for data analysis
+- Collaborated with cross-functional teams using Agile methodology
+
+Data Science Intern | Analytics Corp
+Jan 2020 - May 2021
+- Built predictive models using Python and scikit-learn
+- Analyzed large datasets with Pandas and SQL
+- Created data visualizations with Matplotlib and Tableau
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Technology, 2020
+GPA: 3.8/4.0
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect
+- Google Data Analytics Professional Certificate
+- Machine Learning Specialization (Coursera)
+
+PROJECTS
+E-commerce Platform: Built a full-stack e-commerce application using React, Node.js, and MongoDB
+ML Price Predictor: Developed a machine learning model to predict housing prices using Python and TensorFlow

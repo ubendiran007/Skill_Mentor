@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Vishal V",
+    "email": "vishal@gmail.com",
+    "password": "1234",
+    "created_at": "2025-10-25T12:27:44.747608"
+  },
+  {
+    "id": 2,
+    "name": "DonThamil",
+    "email": "DonThamil@gmail.com",
+    "password": "1234",
+    "created_at": "2025-10-25T14:50:34.375907"
+  }
+]
